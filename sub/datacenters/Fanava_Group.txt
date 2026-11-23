@@ -1,3 +1,1 @@
-vless://01f93877-3307-4e73-ba4c-592d4489a9ea@inexall.cloudvipgamefall.ir:8080?type=tcp&security=tls&sni=newnexip1.nexvpnfun.com&fp=chrome#IR 🇮🇷 ┇ VLESS-TCP-TLS - Fanava Group ┇ 95.38.160.18
-vless://fe75304a-2e17-4eae-b5ce-05b39aff83b2@95.38.233.100:28110?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Fanava Group ┇ 95.38.233.100
-vless://145142bd-fafc-45a3-b2d0-174195694a71@ir.g-boot.ir:443?type=tcp&security=reality&sni=www.nvidia.com&fp=chrome&flow=xtls-rprx-vision&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&sid=9a597f16c2171bab#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.165.15
+trojan://e2bbc15d-8121-4ecf-beb5-1fecf46abfc6@ir.g-boot.ir:443?sni=www.yahoo.com&peer=www.yahoo.com&security=reality#IR 🇮🇷 ┇ TROJAN-TCP-REALITY - Fanava Group ┇ 95.38.165.15

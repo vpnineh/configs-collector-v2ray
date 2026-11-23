@@ -1,12 +1,10 @@
 trojan://humanity@8.6.112.206:443?sni=www.trusteeforward.com&peer=www.trusteeforward.com&security=tls#AT 🇦🇹 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.6.112.206
+vless://412d7fbe-7474-4f1d-86c6-7eebdc628f72@ip.kickfarsi.com:2087?type=http&security=tls&sni=kbfvtb.utady.ir&fp=chrome#AT 🇦🇹 ┇ VLESS-HTTP-TLS - LEVEL3 ┇ 8.6.112.7
 vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@8.6.112.6:2087?type=ws&security=tls&path=/&sni=fx3l5i2wdfxln0.fx6hsv0.ccwu.cc&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.6
-vless://16f63796-3e98-5a7b-b016-540ce6e79007@8.6.112.0:443?type=ws&security=tls&path=/vless&sni=se1.v2less.site&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.0
 vless://ae0dd58e-e222-40bf-84ae-365a97532737@8.35.211.138:2096?type=ws&security=tls&path=/item&sni=pagescm.freen20.cc.cd#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.138
 vless://fc7d2cfe-f5ef-40c8-a848-a0bdc11f6349@8.35.211.242:443?type=ws&security=tls&path=/vlessws&sni=vpn.cintaku.qzz.io&fp=unsafe#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.242
 trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100
-vless://d342d11e-d224-4463-b982-532309285094@8.47.69.60:443?type=ws&security=tls&path=/&sni=ccc.010304.xyz&fp=unsafe#SK 🇸🇰 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.47.69.60
-ss://YWVzLTI1Ni1nY206MTIzNDU2@4.1.4.5:0#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.1.4.5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.2.2.3:4#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.2.2.3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.6.9.7:0#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.6.9.7
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.7.5.4:7#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.7.5.4
