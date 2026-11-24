@@ -2,8 +2,7 @@ vless://95a608b6-bff1-4e10-bb61-0a39f221bb7d@78.159.246.179:2053?type=xhttp&secu
 vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.246.85:2053?type=xhttp&security=tls&path=/api/v1/upload&sni=fitindoor.net&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.246.85
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.250.155:8443?type=xhttp&security=tls&path=/api/v1/upload&sni=plaindune.com&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.250.155
 vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?type=tcp&security=tls&sni=dualarrow.net&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - Global Cloud Network LLC ┇ 78.159.250.83
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.72:8443?type=xhttp&security=tls&sni=plaindune.com&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.240.72
-vless://c720cb74-4c84-4fce-b8ae-637dbaa16199@z1q3pv4g78.rucdncomp.pro:443?type=ws&security=tls&path=/useraction/events/b892639b7195/&sni=z1q3pv4g78.rucdncomp.pro&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Global Cloud Network LLC ┇ 46.243.232.167
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.72:8443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Global Cloud Network LLC ┇ 78.159.240.72
 vless://6a2aff19-ff1f-4a13-96c8-a4d8986a9699@78.159.250.84:8443?type=xhttp&security=tls&path=/api/v1/upload&sni=summerculture.net&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.250.84
 vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.245.75:9002?type=grpc&security=reality&sni=api-maps.yandex.ru&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#RU 🇷🇺 ┇ VLESS-GRPC-RLT - Global Cloud Network LLC ┇ 78.159.245.75
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.245.147:445?type=grpc&security=reality&sni=passport.yandex.ru&fp=chrome&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA#RU 🇷🇺 ┇ VLESS-GRPC-RLT - Global Cloud Network LLC ┇ 78.159.245.147
