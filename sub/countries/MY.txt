@@ -7,8 +7,7 @@ vless://33d67a80-909e-4cec-aa8f-601f6019a8f0@23.27.199.148:24378?type=tcp&securi
 vmess://eyJ2IjoiMiIsInBzIjoiTVkgXHVkODNjXHVkZGYyXHVkODNjXHVkZGZlIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEV4YSBCeXRlcyBOZXR3b3JrIFNkbi5CaGQuIFx1MjUwNyA0NS4xMjcuNS4xMzIiLCJhZGQiOiI0NS4xMjcuNS4xMzIiLCJwb3J0IjoyMDgzLCJpZCI6ImYzYTdhZWExLTBmNWEtNGVkMC04YTUwLWY2ZTdhNzhiZWQzYyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3NEdVRDI4Qnc5dUNNZGJjMnBxQQ@223.25.246.4:8389#MY 🇲🇾 ┇ SHADOWSOCKS-TCP-NTLS - Gigabit Hosting Sdn Bhd ┇ 223.25.246.4
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@202.59.10.102:989#MY 🇲🇾 ┇ SHADOWSOCKS-TCP-NTLS - Gigabit Hosting Sdn Bhd ┇ 202.59.10.102
-vless://fc7d2cfe-f5ef-40c8-a848-a0bdc11f6349@8.35.211.242:443?type=ws&security=tls&path=/vlessws&sni=vpn.cintaku.qzz.io&fp=unsafe#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.242
 vless://ae0dd58e-e222-40bf-84ae-365a97532737@8.35.211.138:2096?type=ws&security=tls&path=/item&sni=pagescm.freen20.cc.cd#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.138
-vless://56e4896e-90a9-4fe0-8480-90d3d68b9928@8.35.211.87:2096?type=ws&security=tls&path=/&sni=go.iranfree.de5.net&fp=chrome#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.87
+vless://fc7d2cfe-f5ef-40c8-a848-a0bdc11f6349@8.35.211.242:443?type=ws&security=tls&path=/vlessws&sni=vpn.cintaku.qzz.io&fp=unsafe#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.242
 vless://297df885-9161-46cb-94d4-90a8a8489645@45.128.54.17:443?type=ws&security=tls&path=/dahuqpws#MY 🇲🇾 ┇ VLESS-WS-TLS - Pq Hosting Plus S.r.l. ┇ 45.128.54.17
 vmess://eyJ2IjoiMiIsInBzIjoiTVkgXHVkODNjXHVkZGYyXHVkODNjXHVkZGZlIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFRJTUUgZG90Q29tIEJlcmhhZCBOby4gMTQsIEphbGFuIE1hamlzdHJldCBVMTI2IEhpY29tIEdsZW5tYXJpZSBJbmR1c3RyaWFsIFBhcmsgNDAxNTAgU2hhaCBBbCBcdTI1MDcgMTkyLjIyOC4xNDUuMTE4IiwiYWRkIjoiMTkyLjIyOC4xNDUuMTE4IiwicG9ydCI6MTAwODYsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
