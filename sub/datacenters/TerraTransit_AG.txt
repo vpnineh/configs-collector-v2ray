@@ -1,1 +1,2 @@
-vless://b0a100ee-c397-43f2-bdae-2adfb7a0d4e5@185.223.252.175:443?type=tcp&security=none&path=/b0a100ee-c397-43f2-bdae-2adfb7a0d4e5#DE 🇩🇪 ┇ VLESS-TCP-NTLS - TerraTransit AG ┇ 185.223.252.175
+vless://1fb26927-5c8e-483f-a3f0-87d6bba962fd@185.179.152.53:2053?type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=0CH2XwDLRrXQ23nIImMXoSoepQud9vjnH0J_xTiW52Q&sid=5a38e686#DE 🇩🇪 ┇ VLESS-TCP-RLT - TerraTransit AG ┇ 185.179.152.53
+vless://b5b563ad-e4ef-4873-9d35-66cc08202aec@185.179.154.10:2053?type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=i6QemXVnjBTtI8X-iHkCjpHFK5o1GKkodcOfqgEl12E&sid=4c82e769#DE 🇩🇪 ┇ VLESS-TCP-RLT - TerraTransit AG ┇ 185.179.154.10
