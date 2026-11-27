@@ -1,5 +1,4 @@
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - IS-AS-1 ┇ 145.79.177.201
 trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?sni=de-1.hysteria.ltd&peer=de-1.hysteria.ltd&security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - IS-AS-1 ┇ 94.103.173.70
-vless://391a32c6-084c-4d61-8e8d-472678021dac@145.79.177.134:6443?type=grpc&security=reality&sni=www.semiconductor.samsung.com&fp=firefox&pbk=a3yUxhq8UVjuSGrtdQZs-epe3B8fepkuCOkGibNyL0E&sid=27b13b0239429b12#DE 🇩🇪 ┇ VLESS-GRPC-RLT - IS-AS-1 ┇ 145.79.177.134
-vless://5c32201a-6c0e-451b-8f0a-24b4bd40df59@89.144.53.4:8445?type=tcp&security=reality&sni=videos.porsche.com&fp=chrome&flow=xtls-rprx-vision&pbk=kBTMVLCNE0jjwuJF6H5-65l5Pe0QToS0Hg-9Tmaa7Sk&sid=1a2b3c4d#DE 🇩🇪 ┇ VLESS-TCP-RLT - IS-AS-1 ┇ 89.144.53.4
-ss://YWVzLTEyOC1nY206NmMwNWQ2OGQ3N2VhODRiMzQ4ODg4NmVhOGJmZmIwNDM@161.129.71.146:17912#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - IS-AS-1 ┇ 161.129.71.146
+vless://391a32c6-084c-4d61-8e8d-472678021dac@145.79.177.134:6443?type=grpc&security=reality&sni=www.semiconductor.samsung.com&fp=chrome&pbk=a3yUxhq8UVjuSGrtdQZs-epe3B8fepkuCOkGibNyL0E&sid=27b13b0239429b12#DE 🇩🇪 ┇ VLESS-GRPC-RLT - IS-AS-1 ┇ 145.79.177.134
+ss://YWVzLTEyOC1nY206V3N5Q2tOQ2tHZm5vcSt4czdxVVJRelZFYndYVWxKR2U@205.209.104.91:17895#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - IS-AS-1 ┇ 205.209.104.91

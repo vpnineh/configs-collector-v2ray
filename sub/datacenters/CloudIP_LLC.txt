@@ -1,1 +1,2 @@
-vless://c777e5b5-9904-4644-947a-e4208a0329d0@es204.mechvpn.online:443?type=tcp&security=tls&fp=chrome&flow=xtls-rprx-vision-udp443#FR 🇫🇷 ┇ VLESS-TCP-TLS - CloudIP LLC ┇ 185.200.244.204
+vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?type=xhttp&security=reality&path=/api/v2/7d94497a&sni=es1.green-tg.com&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&sid=0bf13fb706784403#FR 🇫🇷 ┇ VLESS-XHTTP-RLT - CloudIP LLC ┇ 185.200.244.37
+vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:44200?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - CloudIP LLC ┇ 79.172.204.133
