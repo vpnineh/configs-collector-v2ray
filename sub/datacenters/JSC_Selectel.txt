@@ -1,11 +1,12 @@
-trojan://cWM5aWtWR9@5.101.51.138:2095?sni=ru-1.krugvpn.me&peer=ru-1.krugvpn.me&security=tls#RU 🇷🇺 ┇ TROJAN-TCP-TLS - JSC Selectel ┇ 5.101.51.138
+vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 81.163.22.114
 vless://08ef7604-b3a5-0001-b264-0038fa7c44fc@188.68.216.33:443?type=tcp&security=tls&sni=pmdhivnevikmltdhqp.fcloudservices.site&fp=chrome#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 188.68.216.33
 vless://155e8dd4-a559-407a-9ea8-13a5e829f066@87.228.122.108:4100?type=ws&security=none&path=/v1#RU 🇷🇺 ┇ VLESS-WS-NTLS - JSC Selectel ┇ 87.228.122.108
-vless://9a591702-24c7-4abf-9f14-ac59438a64e6@176.114.95.245:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - JSC Selectel ┇ 176.114.95.245
+vless://6dfb3b5f-e878-48c9-8f49-b2ab0b2a6d48@selec-bs1.gamma-kvn.com:443?type=tcp&security=tls&sni=selec-bs1.gamma-kvn.com&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 46.182.24.167
+vless://6dfb3b5f-e878-48c9-8f49-b2ab0b2a6d48@selec-bs2.gamma-kvn.com:443?type=tcp&security=tls&sni=selec-bs2.gamma-kvn.com&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 46.182.24.208
+vless://6dfb3b5f-e878-48c9-8f49-b2ab0b2a6d48@selek-msk1.gamma-nodes.com:443?type=tcp&security=tls&sni=selek-msk1.gamma-nodes.com&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 81.163.20.190
 vless://9a591702-24c7-4abf-9f14-ac59438a64e6@176.114.95.249:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - JSC Selectel ┇ 176.114.95.249
 vless://e76dc9ca-b09f-07d0-bd4f-316ee0dce041@94.26.249.216:52006?type=tcp&security=tls&sni=clode.fastaichat.ru&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 94.26.249.216
 vless://5d16ac22-6eea-426f-b778-6f4c2961faef@31.184.219.147:9894?type=grpc&security=reality&sni=dl.google.com&fp=chrome&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb#RU 🇷🇺 ┇ VLESS-GRPC-RLT - JSC Selectel ┇ 31.184.219.147
-vless://ef1da56e-8117-42b4-bcd8-9094ebbdf985@5.35.8.37:8444?type=xhttp&security=reality&path=/9e3ee801bb41b934&sni=hel.softriver.site&fp=chrome&pbk=TJjBxMqU12PD9TQ9ZVr-m-LdIxYVokVp5SImQ6Z2iEQ&sid=b8b1d46f23be2a8c#RU 🇷🇺 ┇ VLESS-XHTTP-RLT - JSC Selectel ┇ 5.35.8.37
 vless://1a6fe500-59da-4598-8576-256f06765ffb@212.41.11.152:443?type=tcp&security=reality&sni=ru.sfasti.ru&fp=chrome&flow=xtls-rprx-vision&pbk=J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8&sid=16895459a2c7768d#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC Selectel ┇ 212.41.11.152
 vless://1a6fe500-59da-4598-8576-256f06765ffb@94.26.228.10:443?type=tcp&security=reality&sni=ru.sfasti.ru&flow=xtls-rprx-vision&pbk=J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8&sid=16895459a2c7768d#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC Selectel ┇ 94.26.228.10
 vless://d4e4c02a-d969-47a6-ba0f-3d433fdac206@80.249.131.7:443?type=tcp&security=reality&sni=wa.sfasti.ru&fp=firefox&flow=xtls-rprx-vision&pbk=J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8&sid=16895459a2c7768d#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC Selectel ┇ 80.249.131.7
