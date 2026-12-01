@@ -1,2 +1,2 @@
 vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.36:2053?type=tcp&security=reality&sni=www.funda.nl&flow=xtls-rprx-vision&pbk=u8QY55NuwaED8-IEG2dw5G-VhmB6D5VSxfWhM38_XkA&sid=8807cf28#NL 🇳🇱 ┇ VLESS-TCP-RLT - RoyaleHosting BV ┇ 37.16.74.36
-vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?type=xhttp&security=reality&sni=www.marktplaats.nl&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&sid=1940e849#NL 🇳🇱 ┇ VLESS-XHTTP-RLT - RoyaleHosting BV ┇ 37.16.74.45
+vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?type=xhttp&security=reality&path=/api/v6/media/22154fc8/&sni=www.marktplaats.nl&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&sid=1940e849#NL 🇳🇱 ┇ VLESS-XHTTP-RLT - RoyaleHosting BV ┇ 37.16.74.45

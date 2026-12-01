@@ -1,2 +1,3 @@
-vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?type=xhttp&security=tls&path=/assets/nl02/&sni=94.241.172.107&fp=chrome#NL 🇳🇱 ┇ VLESS-XHTTP-TLS - Timeweb, LLP ┇ 94.241.172.107
-vless://9ffaf9f7-a2ad-47ef-9256-f607b3b3c6cc@147.45.226.155:8443?type=ws&security=tls&path=/&sni=wsnl24.wba-pn.ru&fp=firefox#RU 🇷🇺 ┇ VLESS-WS-TLS - Timeweb, LLP ┇ 147.45.226.155
+vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?type=tcp&security=none#NL 🇳🇱 ┇ VLESS-TCP-NTLS - Timeweb, LLP ┇ 94.241.172.107
+vless://649d9cde-c643-4825-b7a6-982ad48527b5@nl2.x8lab.org:443?type=tcp&security=reality&sni=static.yandex.net&fp=chrome&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41#NL 🇳🇱 ┇ VLESS-TCP-RLT - Timeweb, LLP ┇ 195.133.81.207
+vless://9ffaf9f7-a2ad-47ef-9256-f607b3b3c6cc@147.45.226.155:8443?type=ws&security=tls&path=/&sni=wsnl24.wba-pn.ru&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Timeweb, LLP ┇ 147.45.226.155
