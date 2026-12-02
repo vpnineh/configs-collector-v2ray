@@ -1,7 +1,6 @@
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@136.148.77.250:8388#GB 🇬🇧 ┇ SHADOWSOCKS-TCP-NTLS - Jisc Services Limited ┇ 136.148.77.250
 vmess://eyJ2IjoiMiIsInBzIjoiR0IgXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEppc2MgU2VydmljZXMgTGltaXRlZCBcdTI1MDcgMTM2LjE0OC42NC4yNTIiLCJhZGQiOiJ0b3QtMS5iZXJ6dWxvLmlyIiwicG9ydCI6NTYyNjgsImlkIjoiMDZlNzY5ZjEtOTZmOC00MDcxLTg5MTAtYjhmODFiMjVkNzI0IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
-vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.70
-vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls&path=/&sni=wccfu-ru-79dc.my-fade.cloud&fp=chrome#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.71
-vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69
-vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws&security=none&path=/#GB 🇬🇧 ┇ VLESS-WS-NTLS - Jisc Services Limited ┇ 160.5.217.204
+vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?type=tcp&security=tls&sni=szqbx-ru-77dc.my-fade.cloud#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69
+vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls&sni=aszbk-ru-78dc.my-fade.cloud#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.70
+vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls&sni=wccfu-ru-79dc.my-fade.cloud#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.71
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@160.5.216.135:9880?type=grpc&security=reality&sni=dl.google.com&fp=chrome&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa#GB 🇬🇧 ┇ VLESS-GRPC-RLT - Jisc Services Limited ┇ 160.5.216.135
