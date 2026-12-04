@@ -1,3 +1,5 @@
 vless://92a188aa-2e86-4557-bd30-b2079a70f824@uuyjnfbv.localip.ir:2087?type=tcp&security=tls#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.62
 vless://92a188aa-2e86-4557-bd30-b2079a70f824@ytsdnol.localip.ir:2087?type=tcp&security=tls#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.169
+vless://713142c9-ad09-4894-b35c-645423f3f6c9@mirror.embrofree.org:443?type=tcp&security=reality&sni=dl-cdn.alpinelinux.org&fp=chrome&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28#DE 🇩🇪 ┇ VLESS-TCP-RLT - dataforest GmbH ┇ 195.62.48.51
+vless://651de6cb-df22-45cd-8842-438fdbef87fb@2.59.135.137:7022?type=tcp&security=reality&sni=refersion.com&fp=chrome&pbk=vj5pvcr-2G1kK7hKp937WrwAPtVg4p94HpqeCAuauD4#DE 🇩🇪 ┇ VLESS-TCP-RLT - dataforest GmbH ┇ 2.59.135.137
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&peer=t21.emnode.top&security=tls#SC 🇸🇨 ┇ TROJAN-TCP-TLS - dataforest GmbH ┇ 156.226.174.41
