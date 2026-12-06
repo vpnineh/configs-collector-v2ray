@@ -1,4 +1,5 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@188.123.123.133:989#SK 🇸🇰 ┇ SHADOWSOCKS-TCP-NTLS ┇ 188.123.123.133
-vless://8af1ac56-283b-4fc5-bb33-6892498a0592@188.72.112.1:443?type=xhttp&security=tls&path=/images/brands&sni=images.gadgetflow.my#SK 🇸🇰 ┇ VLESS-XHTTP-TLS ┇ 188.72.112.1
-trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
+vless://8af1ac56-283b-4fc5-bb33-6892498a0592@188.72.112.1:443?type=xhttp&security=tls&sni=images.gadgetflow.my#SK 🇸🇰 ┇ VLESS-XHTTP-TLS ┇ 188.72.112.1
+trojan://humanity@8.47.69.0:443?security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?type=tcp&security=reality#SK 🇸🇰 ┇ VLESS-TCP-RLT - Orion Network Limited ┇ 196.245.153.111

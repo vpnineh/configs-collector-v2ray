@@ -1,7 +1,8 @@
-vless://26843758-24de-4f76-b5d0-624038e353c4@79.182.70.192:443?type=tcp&security=reality&sni=15d7fft.nl11.h1clayd.click&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&sid=c71118d9399fb8c2#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 79.182.70.192
+vless://26843758-24de-4f76-b5d0-624038e353c4@79.182.70.192:443?type=tcp&security=reality#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 79.182.70.192
 vless://423b1d79-08c4-403f-9d5e-c541f791b55f@212.179.49.187:443?type=tcp&security=reality&sni=eu-central.cendora.ru&flow=xtls-rprx-vision&pbk=b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI&sid=00bca5982f82d083#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 212.179.49.187
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?type=tcp&security=reality#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 79.182.70.232
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.182.70.187:443?type=grpc&security=reality&sni=f5c43cg.nl2.h1clayd.click&pbk=2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo&sid=2fb4dfb30416d611#IL 🇮🇱 ┇ VLESS-GRPC-RLT - Bezeq International Ltd. ┇ 79.182.70.187
-vless://eb49d7c0-b97f-470a-86eb-323587467980@79.182.39.180:443?type=tcp&security=reality&path=/&sni=cdn-us.floweb.club&fp=chrome&flow=xtls-rprx-vision&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 79.182.39.180
+vless://eb49d7c0-b97f-470a-86eb-323587467980@79.182.39.180:443?type=tcp&security=reality&sni=cdn-us.floweb.club&fp=chrome&flow=xtls-rprx-vision&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 79.182.39.180
 vless://adf1fac3-cf57-ff40-574c-cf514457eb3f@83.143.106.4:443?type=xhttp&security=reality&path=/&sni=res.cdn.office.net&fp=chrome&pbk=4g8R0-Acc1LjppgvUopldH0Wg3JA2tPXvYB96aJnigo#IL 🇮🇱 ┇ VLESS-XHTTP-RLT - ECL-1 ┇ 83.143.106.4
 ss://YWVzLTI1Ni1jZmI6NDQxNTkzNDI5NQ@31.133.100.49:50004#IL 🇮🇱 ┇ SHADOWSOCKS-TCP-NTLS - O.m.c. Computers & Communications Ltd ┇ 31.133.100.49
 ss://YWVzLTI1Ni1jZmI6ODQ2MDQwMDEzMA@83.229.73.120:50003#IL 🇮🇱 ┇ SHADOWSOCKS-TCP-NTLS - O.m.c. Computers & Communications Ltd ┇ 83.229.73.120
