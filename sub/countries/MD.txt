@@ -1,4 +1,5 @@
 vless://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?type=grpc&security=reality&sni=www.nespresso.com&fp=chrome&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&sid=8f6b499e#MD 🇲🇩 ┇ VLESS-GRPC-RLT ┇ 94.103.2.48
+vless://d2761575-3f08-41ae-9dd1-33ccf86dddd1@94.103.2.224:50445?type=tcp&security=reality&sni=www.icloud.com&fp=chrome&flow=xtls-rprx-vision&pbk=hp9ht_jsxocTnQEbChb1G3JoDF50x-xDT8UYr66D1TQ#MD 🇲🇩 ┇ VLESS-TCP-RLT ┇ 94.103.2.224
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpETTAzOTVMVnF4eWw@45.145.0.31:51348#MD 🇲🇩 ┇ SHADOWSOCKS-TCP-NTLS - Alexhost Srl ┇ 45.145.0.31
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@194.33.40.114:33992#MD 🇲🇩 ┇ SHADOWSOCKS-TCP-NTLS - Inovare-Prim SRL ┇ 194.33.40.114
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.181.158.96:443?sni=uuu-2-8uuu.ccc3cosmo.top&peer=uuu-2-8uuu.ccc3cosmo.top&security=tls#MD 🇲🇩 ┇ TROJAN-TCP-TLS - MivoCloud SRL ┇ 5.181.158.96
