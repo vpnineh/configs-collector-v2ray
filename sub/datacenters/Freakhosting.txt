@@ -1,5 +1,5 @@
 trojan://1DL8uAkZpEB01DbVWN-J-cHgJR8Ju3Gc@46.203.233.127:8446?sni=dl26f4.static.tv-av.fun&peer=dl26f4.static.tv-av.fun&security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - Freakhosting ┇ 46.203.233.127
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEZyZWFraG9zdGluZyBcdTI1MDcgMTkxLjk2Ljk0LjUwIiwiYWRkIjoiMTkxLjk2Ljk0LjUwIiwicG9ydCI6Mjc1MDEsImlkIjoiOTM4NDI5MTEtYmM3Zi00N2U5LWEwMzYtOTA0ZDIwNWIzZDExIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJwYXRoIjoiLyJ9
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gRnJlYWtob3N0aW5nIFx1MjUwNyAzMS41OS41OC4yMzIiLCJhZGQiOiIzMS41OS41OC4yMzIiLCJwb3J0IjoyMDc3MiwiaWQiOiJkNjkwMDdmOS1iMDM4LTQxNTYtZDI3Zi1mODFmMTgwOTRlY2YiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInBhdGgiOiIvcmF5In0
-vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:443?type=ws&security=tls&path=/ws-vless&sni=n-eu-oidh.amberfieldtech.com&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Freakhosting ┇ 82.27.2.201
-vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.229.61:3256?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Freakhosting ┇ 109.176.229.61
+vless://b8f74944-eece-4b77-bd5e-d7a37a737275@82.27.2.201:443?type=ws&security=tls&path=/ws-vless&sni=n-eu-oidh.amberfieldtech.com&fp=firefox#DE 🇩🇪 ┇ VLESS-WS-TLS - Freakhosting ┇ 82.27.2.201
+vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.229.61:62433?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Freakhosting ┇ 109.176.229.61

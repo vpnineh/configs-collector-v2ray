@@ -1,5 +1,4 @@
 trojan://BSs5IAVMQdYuykvDsOYZoa6gNPSGBjAbLL@185.126.236.44:443?sni=www.mesaly.click&peer=www.mesaly.click&security=tls#AT 🇦🇹 ┇ TROJAN-TCP-TLS - BrainStorm Network, Inc ┇ 185.126.236.44
-vless://73615ac1-d383-4a53-a362-7de354de74ec@185.192.124.146:443?type=tcp&security=reality&sni=sao.sys-api-gateway.net&fp=chrome&flow=xtls-rprx-vision&pbk=4cIODdpKT5X1MtkCKo2_TzgQoB-F39jQ-GQqu7n3jAg&sid=1121#BR 🇧🇷 ┇ VLESS-TCP-RLT - BrainStorm Network, Inc ┇ 185.192.124.146
 vmess://eyJ2IjoiMiIsInBzIjoiQ0ggXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEJyYWluU3Rvcm0gTmV0d29yaywgSW5jIFx1MjUwNyAzNy4xNDMuMTMxLjIyOSIsImFkZCI6IjM3LjE0My4xMzEuMjI5IiwicG9ydCI6ODA4MCwiaWQiOiJmOGFhYzJiZS00ZDNjLTRmYTMtOWFmYi04OWI2YzdlMTQ1OTYiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
 ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ@185.226.172.8:8008#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.226.172.8
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.143.129.230:989#FI 🇫🇮 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 37.143.129.230
@@ -14,4 +13,4 @@ ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.255.123.90:989#NG 🇳🇬 ┇ S
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@185.213.23.226:990#NO 🇳🇴 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.213.23.226
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.90.61.153:989#NO 🇳🇴 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.90.61.153
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.47.255.219:989#PR 🇵🇷 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.47.255.219
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21003?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=f3602a3a1cf928b7#SG 🇸🇬 ┇ VLESS-TCP-RLT - BrainStorm Network, Inc ┇ 103.106.229.177
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21002?type=tcp&security=reality&path=/&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=d9a6b52e98121db2#SG 🇸🇬 ┇ VLESS-TCP-RLT - BrainStorm Network, Inc ┇ 103.106.229.177

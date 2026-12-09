@@ -1,8 +1,8 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#AT 🇦🇹 ┇ SHADOWSOCKS-TCP-NTLS - netcup GmbH ┇ 152.53.1.57
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dVcwNEg2VHExMFp3N1pWT1VnNmox@89.58.16.116:2342#AT 🇦🇹 ┇ SHADOWSOCKS-TCP-NTLS - netcup GmbH ┇ 89.58.16.116
-vless://179b1898-1662-4085-907c-8717de536f2b@xray-vless-179b-farham4377.xhostd.app:443?type=ws&security=tls&path=/vless&sni=xray-vless-179b-farham4377.xhostd.app&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - netcup GmbH ┇ 152.53.173.152
 vless://23578a2c-2493-41f0-89ef-d7d3a7b85252@152.53.90.42:8443?type=ws&security=tls&path=/USA1&sni=usa1.pad-service.com&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - netcup GmbH ┇ 152.53.90.42
 vless://5ab065b0-2c7a-45a0-829d-9af9af7d8e05@152.53.120.90:50955?type=tcp&security=none#AT 🇦🇹 ┇ VLESS-TCP-NTLS - netcup GmbH ┇ 152.53.120.90
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?type=tcp&security=reality&path=/&sni=www.github.com&fp=chrome&flow=xtls-rprx-vision&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&sid=10e6b484e4ec#AT 🇦🇹 ┇ VLESS-TCP-RLT - netcup GmbH ┇ 152.53.182.222
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIG5ldGN1cCBHbWJIIFx1MjUwNyA1LjQ1Ljk3LjE0NyIsImFkZCI6IjUuNDUuOTcuMTQ3IiwicG9ydCI6MTA4MDMsImlkIjoiMDE4ZmJmYjctNzIxYS00OWE5LWI5ZjUtZmI1NWQ5MjU5MmI2IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJwYXRoIjoiLyJ9
 vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?type=tcp&security=reality&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&sid=d7f53772804d2cd0#DE 🇩🇪 ┇ VLESS-TCP-RLT - netcup GmbH ┇ 202.61.246.28
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnVlRFJ2TTBUdlk3dHRaQ0d5OUFC@152.53.106.143:2342#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - netcup GmbH ┇ 152.53.106.143
