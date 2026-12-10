@@ -1,6 +1,8 @@
 vless://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?type=grpc&security=reality&sni=www.nespresso.com&fp=chrome&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&sid=8f6b499e#MD 🇲🇩 ┇ VLESS-GRPC-RLT ┇ 94.103.2.48
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpETTAzOTVMVnF4eWw@45.145.0.31:51348#MD 🇲🇩 ┇ SHADOWSOCKS-TCP-NTLS - Alexhost Srl ┇ 45.145.0.31
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@194.33.40.114:33992#MD 🇲🇩 ┇ SHADOWSOCKS-TCP-NTLS - Inovare-Prim SRL ┇ 194.33.40.114
+vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?type=tcp&security=reality&sni=80.66.79.148&fp=chrome&flow=xtls-rprx-vision&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&sid=07e75086#MD 🇲🇩 ┇ VLESS-TCP-RLT - Inovare-Prim SRL ┇ 80.66.79.148
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&sni=feeds-k8uw.sagereef.org&fp=firefox#MD 🇲🇩 ┇ VLESS-GRPC-TLS - Moldtelecom SA ┇ 89.35.14.41
 vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@md1.univesalsrv.com:443?type=grpc&security=reality&sni=md1.univesalsrv.com&fp=chrome&pbk=xWejOQUn2koOUorUPSrHMLM-lyHlZ441KzxKc9bLmkY&sid=221ba6174224ca5b#MD 🇲🇩 ┇ VLESS-GRPC-RLT - Moldtelecom SA ┇ 89.35.14.90
 vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@89.35.14.33:443?type=grpc&security=reality&sni=md4.univesalsrv.com&fp=chrome&pbk=TZVMqglhHzteJ6t34mtku75LKzXNq0CB6glKYMAH6zg&sid=8e07337954f9823f#MD 🇲🇩 ┇ VLESS-GRPC-RLT - Moldtelecom SA ┇ 89.35.14.33
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.121.87.89:989#MD 🇲🇩 ┇ SHADOWSOCKS-TCP-NTLS - Trabia SRL ┇ 192.121.87.89
