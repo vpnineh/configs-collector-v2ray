@@ -1,3 +1,4 @@
 vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:5349?type=tcp&security=none&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-NTLS - Papadakis IT ┇ 204.11.2.50
 vless://555bd59a-07db-4f19-868a-6f514d06947f@turkey.nyanners.ir:2032?type=ws&security=none&path=/audio#DE 🇩🇪 ┇ VLESS-WS-NTLS - Papadakis IT ┇ 204.11.2.152
+vless://ef05d108-108d-42af-a6e4-95fa1f24fbf1@deone.zqpm.ir:22421?type=tcp&security=reality&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520#DE 🇩🇪 ┇ VLESS-TCP-RLT - Papadakis IT ┇ 204.11.2.66
 vless://521d384f-450a-49fc-b9cd-d47f58694efd@204.11.2.127:59281?type=tcp&security=reality&sni=microsoft.com&fp=chrome&pbk=4K7x16NGDZo_Aab1KDA-PuwG9kna01BQh0xmChru8X0&sid=05cb8bed1b6fd3cc#DE 🇩🇪 ┇ VLESS-TCP-RLT - Papadakis IT ┇ 204.11.2.127
