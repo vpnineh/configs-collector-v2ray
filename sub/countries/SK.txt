@@ -1,3 +1,5 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@188.123.123.133:989#SK 🇸🇰 ┇ SHADOWSOCKS-TCP-NTLS ┇ 188.123.123.133
-trojan://humanity@8.47.69.0:443?security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
+vless://687393f3-e3fb-4f25-a4d8-325697bf3d5f@rsvnor.jz0ntuaiib.h1cloud.lol:443?type=tcp&security=none#SK 🇸🇰 ┇ VLESS-TCP-NTLS ┇ 188.72.112.1
+vless://7ea0bf5a-8269-46fa-b09c-3b57540ff398@188.72.112.2:443?type=xhttp&security=tls&path=/scg-6bfd3e63610a079267df3955574b6568&sni=scg-yc8.scroogethebest.com&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS ┇ 188.72.112.2
+trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100

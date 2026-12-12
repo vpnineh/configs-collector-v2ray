@@ -1,10 +1,9 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY@156.67.120.205:51628#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS ┇ 156.67.120.205
 vless://dabb9a19-03ab-4cdf-8963-d3c45eb0f80d@83.168.111.58:443?type=tcp&security=reality&sni=soulful.host&fp=chrome&flow=xtls-rprx-vision&pbk=4h74KXbkBMYOhJkZabJNsf85cI91ytap_gkl56mzjTU#PL 🇵🇱 ┇ VLESS-TCP-RLT ┇ 83.168.111.58
-vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?type=tcp&security=reality#PL 🇵🇱 ┇ VLESS-TCP-RLT - 1337 Services GmbH ┇ 45.138.16.58
+vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&sid=849711f2b99d1176#PL 🇵🇱 ┇ VLESS-TCP-RLT - 1337 Services GmbH ┇ 45.138.16.58
 vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@tg.riotvpn.eu:443?type=tcp&security=reality&sni=ads.x5.ru&fp=chrome&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=2f49bccf11150ef2#PL 🇵🇱 ┇ VLESS-TCP-RLT - AS Consulting Sp. z o. o. ┇ 185.32.6.222
 vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFTLVNQUklPIFx1MjUwNyAxMDQuMjUyLjMwLjIzMyIsImFkZCI6ImZya29ua29yLnZlbG1vci54eXoiLCJwb3J0Ijo2NzE4LCJpZCI6IjFjNDZlN2VlLWJhMDEtNGQzZC04NjI1LTc3NTIyNTNmNzBhYyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
 vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gQVMtVlVMVFIgXHUyNTA3IDcwLjM0LjI1Mi4xNzYiLCJhZGQiOiI3MC4zNC4yNTIuMTc2IiwicG9ydCI6ODA4MSwiaWQiOiI5ODRmZjI0ZS0yYmJiLTQ0NjEtYTc2MS1iZjhjY2I3N2I4MGQiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii8ifQ
-vless://5f957d32-9acb-4093-ac35-6c886ea9367c@cloudflare.finland.isfpc.ir:8516?type=tcp&security=tls&sni=cloudflare.finland.isfpc.ir&fp=chrome#PL 🇵🇱 ┇ VLESS-TCP-TLS - AS-VULTR ┇ 64.176.77.157
 vless://6eebb521-1844-4c3c-bf54-fb0e19870f80@64.176.64.194:25585?type=tcp&security=none#PL 🇵🇱 ┇ VLESS-TCP-NTLS - AS-VULTR ┇ 64.176.64.194
 ss://YWVzLTI1Ni1nY206WXlDQmVEZFlYNGNhZEhwQ2trbWRKTHE4@178.255.45.189:43893#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Artnet Sp. z o.o. ┇ 178.255.45.189
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@194.15.196.66:5004#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Artnet Sp. z o.o. ┇ 194.15.196.66
@@ -14,15 +13,16 @@ vless://501a2da5-cb22-4a3f-915e-e3b821d1d62d@87.199.205.28:443?type=tcp&security
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@84.17.55.133:33992#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Datacamp Limited ┇ 84.17.55.133
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@5.188.108.10:989#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - G-Core Labs S.A. ┇ 5.188.108.10
 ss://YWVzLTI1Ni1jZmI6NDQxNTkzNDI5NQ@82.118.21.21:50004#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Green Floid LLC ┇ 82.118.21.21
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&sid=fa3ea655619a3e78#PL 🇵🇱 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 82.118.22.161
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNalU5eUdjdWRxUWxWSDF5M0tpQThm@90.156.228.141:46717#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Jsc timeweb ┇ 90.156.228.141
 vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@83.168.71.216:443?type=tcp&security=reality&sni=ads.x5.ru&fp=chrome&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=2f49bccf11150ef2#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 83.168.71.216
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDeGdSVFpSRTV1clZmYmJuR1N5cg@217.138.209.122:8389#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - M247 Europe SRL ┇ 217.138.209.122
 vless://7eb234e9-d47e-4dfe-bff3-a0d41a0c4e1d@193.34.213.38:443?type=tcp&security=reality&sni=app.prostocalc.com&fp=chrome&flow=xtls-rprx-vision&pbk=c_9pNYSprG0wT-8Dz68poWfpFCktGVKIrX_EVG3J4wk&sid=f49814084db8f3a6#PL 🇵🇱 ┇ VLESS-TCP-RLT - MEVSPACE sp. z o.o. ┇ 193.34.213.38
+ss://YWVzLTI1Ni1jZmI6SFNadXlKUWNXZThkeE5kRg@217.30.10.68:9043#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Melbikomas UAB ┇ 217.30.10.68
 ss://YWVzLTI1Ni1jZmI6S0JHalpZY3k0U3lSU2htQQ@217.30.10.70:9044#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Melbikomas UAB ┇ 217.30.10.70
-ss://YWVzLTI1Ni1jZmI6d2pUdWdYM1p0SE1COWMzWg@217.30.10.68:9057#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Melbikomas UAB ┇ 217.30.10.68
 ss://YWVzLTI1Ni1jZmI6TjdqM3BkVFlrS21zeThDUg@217.30.10.44:9095#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Melbikomas UAB ┇ 217.30.10.44
 ss://YWVzLTI1Ni1jZmI6WnBORERLUnU5TWFnTnZhZg@217.30.10.64:9015#PL 🇵🇱 ┇ SHADOWSOCKS-TCP-NTLS - Melbikomas UAB ┇ 217.30.10.64
-vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIE5ld3NlcnZlcmxpZmUgTExDIFx1MjUwNyA0NS4xNDQuNDguMzIiLCJhZGQiOiI0NS4xNDQuNDguMzIiLCJwb3J0Ijo1Nzg5MSwiaWQiOiJlMDM0NDVmMi1lNTYyLTQ2MGMtOWM2Zi0wM2Q4NDEyMjhkNDciLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
+vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIE5ld3NlcnZlcmxpZmUgTExDIFx1MjUwNyA0NS4xNDQuNDguMzIiLCJhZGQiOiI0NS4xNDQuNDguMzIiLCJwb3J0Ijo1NzA3MiwiaWQiOiJkOGY0NWJiYi1lODRkLTRhZDUtYWE2My05NzBmMTM0NWIxNjQiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AifQ
 vless://3d730013-2c01-42bd-9034-7aaf56da37bb@pl1.bexait.ir:2434?type=tcp&security=reality&sni=icloud.com&fp=chrome&pbk=yzCvRpbQ-cRePaJAuQkw42_xEf-R860gFsQwoPki2E0&sid=9de041877612a718#PL 🇵🇱 ┇ VLESS-TCP-RLT - Newserverlife LLC ┇ 45.144.49.55
 vless://3d730013-2c01-42bd-9034-7aaf56da37bb@pl10.bexait.ir:2434?type=tcp&security=reality&sni=icloud.com&fp=chrome&pbk=yzCvRpbQ-cRePaJAuQkw42_xEf-R860gFsQwoPki2E0&sid=9de041877612a718#PL 🇵🇱 ┇ VLESS-TCP-RLT - Newserverlife LLC ┇ 45.144.51.182
 vless://3d730013-2c01-42bd-9034-7aaf56da37bb@pl2.bexait.ir:2434?type=tcp&security=reality&sni=icloud.com&fp=chrome&pbk=yzCvRpbQ-cRePaJAuQkw42_xEf-R860gFsQwoPki2E0&sid=9de041877612a718#PL 🇵🇱 ┇ VLESS-TCP-RLT - Newserverlife LLC ┇ 45.144.49.141
@@ -41,4 +41,4 @@ vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVT
 vmess://eyJ2IjoiMiIsInBzIjoiUEwgXHVkODNjXHVkZGY1XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFNQLU5ZSiBcdTI1MDcgNDUuMzkuMjU1Ljk5IiwiYWRkIjoiNDUuMzkuMjU1Ljk5IiwicG9ydCI6MjA1MywiaWQiOiJkNDlhMjUzNC03YWM0LTQyOWYtODc5ZC1kZTQ4Mjk2ZDE5YjQiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsInBhdGgiOiIvM3gifQ
 vless://767bb494-e396-4293-a7ed-ae3fe7e82382@45.39.255.134:443?type=tcp&security=reality&sni=vk.link&fp=chrome&flow=xtls-rprx-vision&pbk=RiAnj7Rz8NQYatWdc-3zmiRHo9hNDdjb9rNrlmYS2B4&sid=461cc745140ef1#PL 🇵🇱 ┇ VLESS-TCP-RLT - SP-NYJ ┇ 45.39.255.134
 trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?sni=static.24ip.me&peer=static.24ip.me&security=tls#PL 🇵🇱 ┇ TROJAN-TCP-TLS - Scaleway S.a.s. ┇ 151.115.101.137
-vless://0b0915d7-6800-4580-a44b-77d84f105e6a@185.79.138.71:448?type=tcp&security=reality#PL 🇵🇱 ┇ VLESS-TCP-RLT - VAD SRL ┇ 185.79.138.71
+vless://0b0915d7-6800-4580-a44b-77d84f105e6a@185.79.138.71:448?type=tcp&security=reality&sni=www.samsung.com&fp=chrome&pbk=CsDgNRcCwCkPIslfZpKTIK71KFpIFNsotbdzKcZVoH8&sid=cd21e552537c7c0b#PL 🇵🇱 ┇ VLESS-TCP-RLT - VAD SRL ┇ 185.79.138.71

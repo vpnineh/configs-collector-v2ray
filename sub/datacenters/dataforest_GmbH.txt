@@ -1,4 +1,5 @@
-vless://92a188aa-2e86-4557-bd30-b2079a70f824@uuyjnfbv.localip.ir:2087?type=tcp&security=tls#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.62
-vless://92a188aa-2e86-4557-bd30-b2079a70f824@ytsdnol.localip.ir:2087?type=tcp&security=tls#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.169
+vless://92a188aa-2e86-4557-bd30-b2079a70f824@uuyjnfbv.localip.ir:2087?type=tcp&security=tls&sni=uuyjnfbv.localip.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.62
+vless://92a188aa-2e86-4557-bd30-b2079a70f824@ytsdnol.localip.ir:2087?type=tcp&security=tls&sni=ytsdnol.localip.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-TCP-TLS - dataforest GmbH ┇ 94.103.168.169
+vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@leviko-de7022.shopingggg.ir:443?type=tcp&security=reality&sni=deepl.com&fp=firefox&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&sid=0b13a6123f41#DE 🇩🇪 ┇ VLESS-TCP-RLT - dataforest GmbH ┇ 45.145.40.35
 vless://f0c92f6b-7531-4d30-9af5-a663a4936ee9@195.62.48.51:443?type=tcp&security=reality&sni=dl-cdn.alpinelinux.org&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28#DE 🇩🇪 ┇ VLESS-TCP-RLT - dataforest GmbH ┇ 195.62.48.51
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls#SC 🇸🇨 ┇ TROJAN-TCP-TLS - dataforest GmbH ┇ 156.226.174.41
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?sni=t29.emnode.top&peer=t29.emnode.top&security=tls#SC 🇸🇨 ┇ TROJAN-TCP-TLS - dataforest GmbH ┇ 156.226.174.41
