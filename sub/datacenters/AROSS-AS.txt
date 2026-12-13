@@ -1,1 +1,2 @@
-vless://2e7bd251-52be-4ffa-b79e-108e1fe07185@116.213.43.43:11106?type=tcp&security=reality&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=-13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns&sid=da12e31124830d42#HK 🇭🇰 ┇ VLESS-TCP-RLT - AROSS-AS ┇ 116.213.43.43
+ss://YWVzLTEyOC1nY206M2Y4NTc5OTktZGQ3MC00NjI5LThkY2QtMzRhNTYyNThmNjQz@zf-bgp.tunnel.dlidli.de:23451#HK 🇭🇰 ┇ SHADOWSOCKS-TCP-NTLS - AROSS-AS ┇ 123.253.227.205
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?type=raw&security=reality&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&sid=c5265be9bcd5c30c#US 🇺🇸 ┇ VLESS-RAW-RLT - AROSS-AS ┇ 38.55.146.72
