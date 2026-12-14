@@ -1,6 +1,4 @@
 vless://b229d38c-35ec-4a0b-9c86-8fceba243d6c@95.129.234.108:8443?type=xhttp&security=tls&path=/ccxf5snr06b8xxb6&sni=hazel-beacon.cdn.cachefleet.com&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Ddos-guard Ltd ┇ 95.129.234.108
 vless://88281d02-b387-4fe3-918e-26ed331e6d08@95.129.234.113:8443?type=xhttp&security=tls&path=/ccxf5snr06b8xxb6&sni=tansy-wharf.cdn.cachefleet.com&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Ddos-guard Ltd ┇ 95.129.234.113
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?type=ws&security=tls&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357&sni=d.nehtar.ru&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 95.129.236.149
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?type=tcp&security=none&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Ddos-guard Ltd ┇ 95.129.236.149
 vless://851ed0d8-a37b-452d-8ef2-5b6c2d28a060@95.129.236.252:443?type=ws&security=tls&path=/api/v2/camera/events/8f4c2d&sni=azs.benz.ink#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 95.129.236.252
-vless://a7ae3a6d-794e-4da0-b6f5-b9ad1f16dc65@95.129.232.184:443?type=ws&security=tls&path=/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444&sni=global.prem-ai.shop&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 95.129.232.184
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@185.178.208.140:443?type=ws&security=tls&path=/ws/ek7Qp2mZ&sni=h1.werfad.online#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 185.178.208.140
