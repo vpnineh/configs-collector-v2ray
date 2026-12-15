@@ -1,9 +1,6 @@
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.106:443?type=ws&security=tls&path=/ws/Default&sni=core-d1cc3c-bbaab5-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.106
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.109:443?type=ws&security=tls&path=/ws/Default&sni=srv-59626b-f0a855-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.109
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.110:443?type=ws&security=tls&path=/ws/Default&sni=core-1d94b4-5a2002-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.110
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.113:443?type=ws&security=tls&path=/ws/Default&sni=app-07f7db-36f466-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.113
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.114:443?type=ws&security=tls&path=/ws/Default&sni=net-2d40b1-748d51-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.114
 vless://Default@69.46.46.122:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-e0f2.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.122
+vless://Default@69.46.46.110:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-ad76.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.110
+vless://Default@69.46.46.113:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-db1d.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.113
 vless://Default@69.46.46.117:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-c8e8.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.117
 vless://Default@69.46.46.121:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-de5d.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.121
 vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.141:443?type=ws&security=tls&path=/ws/Default&sni=api-ro64rg-47fdet7-bfab5a-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.141
@@ -12,10 +9,10 @@ vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.143:443?type=ws&security=t
 vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.144:443?type=ws&security=tls&path=/ws/Default&sni=sys-ydfsy32ygh-yeg75tyjsv-ue7y-e1f02a-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.144
 vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.146:443?type=ws&security=tls&path=/ws/Default&sni=app-ysgsu34-iehe737-ddf-3d08d6-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.146
 vless://d171ca507f47835e6bad52df8369af13@69.46.46.71:443?type=ws&security=tls&path=/ws/d171ca507f47835e6bad52df8369af13&sni=net-7a9ed4-1d0d16-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.71
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.36:443?type=ws&security=tls&path=/ws/Default&sni=srv-caef5f-fcd991-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.36
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.37:443?type=ws&security=tls&path=/ws/Default&sni=service-2e9ca4-a3c172-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.37
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.38:443?type=ws&security=tls&path=/ws/Default&sni=vhr-ghy7ygsj-7syh-8494cf-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.38
-vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.41:443?type=ws&security=tls&path=/ws/Default&sni=srv-c8b7ee-fd2c23-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.41
+vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.36:443?type=ws&security=tls&path=/ws/Default&sni=cloud-0c44e0-da06fa-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.36
+vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.37:443?type=ws&security=tls&path=/ws/Default&sni=web-09a073-57310f-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.37
+vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.38:443?type=ws&security=tls&path=/ws/Default&sni=app-a5e1ab-a5a75c-production.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.38
+vless://Default@69.46.46.41:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-de24.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.41
 vless://Default@69.46.46.43:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-b282.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.43
 vless://Default@69.46.46.44:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-c507.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.44
 vless://Default@69.46.46.45:443?type=ws&security=tls&path=/ws/vless/Default?ed=2048&sni=ezaccess1-slv-ezaccess1-5222.up.railway.app&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - MPDCOL ┇ 69.46.46.45

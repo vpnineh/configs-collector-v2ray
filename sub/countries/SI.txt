@@ -1,5 +1,4 @@
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?type=ws&security=tls&path=/vless&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome#SI 🇸🇮 ┇ VLESS-WS-TLS ┇ 109.224.231.4
-vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?type=ws&security=tls&path=/stream/PANEL_ZEUS/548f3d923efa/loc-1&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&fp=unsafe#SI 🇸🇮 ┇ VLESS-WS-TLS - Cloudflare London, LLC ┇ 92.53.189.245
 vless://50414e45-4c5f-5a45-5553-b0daec02dad9@92.53.190.14:443?type=ws&security=tls&path=/stream/PANEL_ZEUS/b0daec02dad9&sni=ykzsv4etucrs.b12092415.workers.dev#SI 🇸🇮 ┇ VLESS-WS-TLS - Cloudflare London, LLC ┇ 92.53.190.14
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#SI 🇸🇮 ┇ SHADOWSOCKS-TCP-NTLS - Optimus IT d.o.o. ┇ 192.71.244.49
 vless://bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2@62.182.195.45:8378?type=xhttp&security=none&path=/upd#SI 🇸🇮 ┇ VLESS-XHTTP-NTLS - SIA VEESP ┇ 62.182.195.45
