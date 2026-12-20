@@ -1,5 +1,6 @@
-vless://369686d3-3758-42e6-af32-36fcc2f425dc@8.6.112.0:443?type=tcp&security=tls#AT 🇦🇹 ┇ VLESS-TCP-TLS - LEVEL3 ┇ 8.6.112.0
 vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@8.6.112.6:2087?type=ws&security=tls&path=/&sni=fx3l5i2wdfxln0.fx6hsv0.ccwu.cc&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.6
+vless://2ef30a82-2f35-42a7-8908-da4b6124f293@8.6.112.0:443?type=tcp&security=tls#AT 🇦🇹 ┇ VLESS-TCP-TLS - LEVEL3 ┇ 8.6.112.0
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@82.24.108.121:443?type=tcp&security=reality&sni=anytype.io&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#DE 🇩🇪 ┇ VLESS-TCP-RLT - LEVEL3 ┇ 82.24.108.121
 vless://ae0dd58e-e222-40bf-84ae-365a97532737@8.35.211.138:2096?type=ws&security=tls&path=/item&sni=pagescm.freen20.cc.cd#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.138
 trojan://humanity@8.47.69.0:443?security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100
@@ -7,6 +8,4 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@4.1.2.0:8#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - L
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.1.3.1:7#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.1.3.1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.1.8.3:9#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.1.8.3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.2.2.0:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.2.2.0
-ss://YWVzLTI1Ni1nY206MTIzNDU2@4.7.4.4:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.7.4.4
-ss://YWVzLTI1Ni1nY206MTIzNDU2@4.7.5.2:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.7.5.2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.7.7.1:4#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.7.7.1
