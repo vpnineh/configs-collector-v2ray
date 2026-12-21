@@ -1,3 +1,2 @@
-vless://awlix_ir@85.9.194.75:443?type=tcp&security=none#FI 🇫🇮 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 85.9.194.75
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@194.113.74.166:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 194.113.74.166
-vless://eab90eed-4f0f-4160-baac-f9e64fbb5a35@usa.rehan-iogsar.ir:8443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-RLT - UPCLOUDUSA ┇ 209.50.51.179
+vless://eab90eed-4f0f-4160-baac-f9e64fbb5a35@usa.rehan-iogsar.ir:8443?type=xhttp&security=reality&path=/&sni=USA.rehan-iogsar.ir&fp=chrome&pbk=nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw&sid=4d0e66a8#US 🇺🇸 ┇ VLESS-XHTTP-RLT - UPCLOUDUSA ┇ 209.50.51.119

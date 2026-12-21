@@ -1,4 +1,5 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@188.123.123.133:989#SK 🇸🇰 ┇ SHADOWSOCKS-TCP-NTLS ┇ 188.123.123.133
-vless://234aa572-de1d-420b-9101-a305cfd4f1de@st23.erast-gold.ru:443?type=tcp&security=none#SK 🇸🇰 ┇ VLESS-TCP-NTLS ┇ 188.72.112.1
-trojan://humanity@8.47.69.0:443?security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
+vless://366ef429-ac3f-4131-83ae-48616df5a281@cdn24.sharfvpn.top:443?type=xhttp&security=tls&path=/api/v4/media/session/poll&sni=cdn24.sharfvpn.top&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS ┇ 188.72.112.1
+trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.104:443?type=tcp&security=reality&sni=5d0319t.nl7.h1clayd.click&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f#SK 🇸🇰 ┇ VLESS-TCP-RLT - Orion Network Limited ┇ 196.245.153.104
