@@ -2,9 +2,7 @@ vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?type=tcp&secur
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.212
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.220
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.234:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.234
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.251
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.207
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?type=tcp&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.190
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?type=tcp&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=ios&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.240.125.227
-vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.4.34
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.240.5.25
-vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@196.240.6.120:443?type=xhttp&security=tls&sni=20be5387.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.6.120
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?type=tcp&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.240.125.227
+vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.5.35
