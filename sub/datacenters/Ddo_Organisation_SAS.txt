@@ -1,3 +1,4 @@
 vless://71b9b927-f2bd-4443-bd61-85518410be69@141.0.187.228:2083?type=ws&security=tls&path=/vless-ws&sni=speedtestmark.com&fp=firefox#FR 🇫🇷 ┇ VLESS-WS-TLS - Ddo Organisation SAS ┇ 141.0.187.228
 vless://491819d4-486e-4f7f-83d5-d3b7e3824186@141.0.187.119:443?type=tcp&security=reality&sni=grafana.wetkiss.ru&flow=xtls-rprx-vision&pbk=NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA&sid=d27809ab7c93561d#FR 🇫🇷 ┇ VLESS-TCP-RLT - Ddo Organisation SAS ┇ 141.0.187.119
 vless://6cf6d70c-c444-4f49-894e-9f33429238b6@141.0.187.4:11443?type=tcp&security=reality&sni=141.0.187.4&flow=xtls-rprx-vision&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&sid=26ca0f0ba115925d#FR 🇫🇷 ┇ VLESS-TCP-RLT - Ddo Organisation SAS ┇ 141.0.187.4
+vless://8f3e293d-4462-46c5-b5f4-c263ca889d93@141.0.187.32:443?type=tcp&security=reality&sni=git.wetkiss.ru&fp=chrome&flow=xtls-rprx-vision&pbk=NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA&sid=d27809ab7c93561d#FR 🇫🇷 ┇ VLESS-TCP-RLT - Ddo Organisation SAS ┇ 141.0.187.32

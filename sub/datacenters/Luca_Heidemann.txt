@@ -1,2 +1,2 @@
 trojan://I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu@gr.itgyounes.ir:2053?sni=www.speedtest.net&peer=www.speedtest.net&security=reality#DE 🇩🇪 ┇ TROJAN-TCP-REALITY - Luca Heidemann ┇ 217.69.167.144
-vless://9e998501-eaae-4d7e-bbe5-6cecfaef8334@217.69.167.135:15392?type=tcp&security=none#DE 🇩🇪 ┇ VLESS-TCP-RLT - Luca Heidemann ┇ 217.69.167.135
+vless://9e998501-eaae-4d7e-bbe5-6cecfaef8334@217.69.167.135:15392?type=grpc&security=reality&sni=google.com&fp=chrome&pbk=O8yFUnhj9NOtJ2eUVQTwrGk8HrkHq94QAO090azV428&sid=6a326909#DE 🇩🇪 ┇ VLESS-GRPC-RLT - Luca Heidemann ┇ 217.69.167.135
