@@ -1,9 +1,12 @@
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.198
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.212
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.207
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.251
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?type=xhttp&security=tls&sni=bc28780a.ferrin.uk&fp=firefox#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.4.34
 vless://297df900-66da-4427-8261-3f6cdb524015@196.240.5.35:443?type=xhttp&security=tls&path=/&sni=297df900.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.5.35
-vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?type=xhttp&security=tls&path=/fi&sni=3617be38.ferrin.uk&fp=firefox#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.5.36
-vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.6.129
+vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.240.5.36
+vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.5.37
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.9:443?type=xhttp&security=tls&sni=bc28780a.ferrin.uk#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.9
+vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@196.240.6.130:443?type=xhttp&security=tls&path=/&sni=a7eb55b9.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.6.130
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?type=xhttp&security=tls&sni=bc28780a.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.6.128
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?type=xhttp&security=tls&path=/&sni=bc28780a.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.7
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.9:443?type=xhttp&security=tls&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&sni=bc28780a.ferrin.uk#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.9
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?type=xhttp&security=tls&path=/fi&sni=bc28780a.ferrin.uk&fp=firefox#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.8
