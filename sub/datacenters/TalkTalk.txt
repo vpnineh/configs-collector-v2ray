@@ -1,1 +1,2 @@
 vless://95f85937-7b95-45c4-8d69-95da6a978569@dl.megadrishto.com:443?type=grpc&security=tls&sni=dl.megadrishto.com&fp=chrome#GB 🇬🇧 ┇ VLESS-GRPC-TLS - TalkTalk ┇ 80.47.13.182
+vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?type=ws&security=tls&path=/api/v2/stream&sni=pl01.importmsk.org&fp=chrome#GB 🇬🇧 ┇ VLESS-WS-TLS - TalkTalk ┇ 80.47.13.5
