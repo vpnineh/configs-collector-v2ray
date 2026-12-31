@@ -1,6 +1,7 @@
-vless://2ef30a82-2f35-42a7-8908-da4b6124f293@8.6.112.0:443?type=ws&security=tls&path=/&sni=worker3.jiyaho8345.workers.dev&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.0
+vless://4f5deb9f-3354-45ec-8f55-b2c6b4cb149a@8.6.112.0:443?type=ws&security=tls&path=/gkOut3g6sZDs9hSO&sni=worker3.tixid15058.workers.dev&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.0
 vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@8.6.112.6:2087?type=ws&security=tls&path=/&sni=fx3l5i2wdfxln0.fx6hsv0.ccwu.cc&fp=chrome#AT 🇦🇹 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.6.112.6
 vless://ae0dd58e-e222-40bf-84ae-365a97532737@8.35.211.138:2096?type=ws&security=tls&path=/item&sni=pagescm.freen20.cc.cd#MY 🇲🇾 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.35.211.138
-trojan://humanity@8.47.69.0:443?security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
+trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#SK 🇸🇰 ┇ TROJAN-TCP-TLS - LEVEL3 ┇ 8.47.69.0
 vless://Telegramid@8.47.69.100:443?type=xhttp&security=tls&path=/TelegramChannel:@daredevil_404&sni=daredevil2.manufacturingcity.ir&fp=chrome#SK 🇸🇰 ┇ VLESS-XHTTP-TLS - LEVEL3 ┇ 8.47.69.100
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.6.4.0:4#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - LEVEL3 ┇ 4.6.4.0
+vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.39.125.124:2053?type=ws&security=tls&path=/&sni=alireza48596.pages.dev&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - LEVEL3 ┇ 8.39.125.124

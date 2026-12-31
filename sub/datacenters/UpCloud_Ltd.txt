@@ -1,3 +1,3 @@
 vless://V2XNET-V2XNET@94.237.83.139:443?type=xhttp&security=tls&path=/user&sni=3x-ui-upgrade2.seenode.app&fp=chrome#FI 🇫🇮 ┇ VLESS-XHTTP-TLS - UpCloud Ltd ┇ 94.237.83.139
-vless://486161ba-79d2-466c-84cf-67b1aa004e23@b1.abol.ahbpanel.ir:443?type=tcp&security=reality#GB 🇬🇧 ┇ VLESS-TCP-RLT - UpCloud Ltd ┇ 94.237.52.67
+vless://486161ba-79d2-466c-84cf-67b1aa004e23@b1.abol.ahbpanel.ir:443?type=tcp&security=reality&sni=tapsi.ir&fp=chrome&pbk=DBdgnNwtT2_qYt6twpSiIVrui9cbUDmJGdqnxq76hX0&sid=e645e5837f9f02f8#GB 🇬🇧 ┇ VLESS-TCP-RLT - UpCloud Ltd ┇ 94.237.52.67
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozUmgwOVpKam5SQ3dwaEl5NUs5YVRUMTZ2UjlMdDVkRg@H1.abol.ahbpanel.ir:1080#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - UpCloud Ltd ┇ 94.237.111.164

@@ -1,2 +1,3 @@
 vless://92faefbb-50b4-4463-8b2a-6a175ce06a52@82.148.233.99:443?type=grpc&security=reality&sni=gateway.icloud.com&fp=chrome&pbk=XPVnwRi7i6Bm7180IJ2ubJ9woCC4NyUOlpAQdx0gQyI&sid=9c8fd980#GB 🇬🇧 ┇ VLESS-GRPC-RLT - Netnorth Limited ┇ 82.148.233.99
 vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?type=tcp&security=reality&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&sid=34d522eb873ccc55#GB 🇬🇧 ┇ VLESS-TCP-RLT - Netnorth Limited ┇ 82.148.230.250
+vless://308e77f3-497c-44e9-bdd7-fef91bde53ac@82.148.230.249:443?type=tcp&security=reality&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8&sid=ae003b493b7cb759#GB 🇬🇧 ┇ VLESS-TCP-RLT - Netnorth Limited ┇ 82.148.230.249

@@ -1,4 +1,2 @@
 vless://2aa7f4b1-e859-46d0-b8ac-8587811ab7b1@212.67.9.113:2200?type=ws&security=none&path=/v1#RU 🇷🇺 ┇ VLESS-WS-NTLS - Beget LLC ┇ 212.67.9.113
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?type=ws&security=tls&path=/api/v2/events&sni=veylr.org&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Beget LLC ┇ 45.12.19.163
 vless://c61ec320-29f1-4e00-9272-8b676e6957b4@89.169.39.55:443?type=tcp&security=reality&sni=max.ru&fp=chrome&flow=xtls-rprx-vision&pbk=Lbug_wz0y9xgKeDK44D9kuUap0fXzNKyv_nMJxnZRzU&sid=28a059440d3d5ba1#RU 🇷🇺 ┇ VLESS-TCP-RLT - Beget LLC ┇ 89.169.39.55
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:2053?type=tcp&security=reality&sni=5.35.93.204&fp=chrome&flow=xtls-rprx-vision&pbk=SM18XQnz_rj9IKlheoC2SeE2lEQuKqu_WsB_AdqnriU&sid=996b844e6f02506a#RU 🇷🇺 ┇ VLESS-TCP-RLT - Beget LLC ┇ 5.35.93.204
