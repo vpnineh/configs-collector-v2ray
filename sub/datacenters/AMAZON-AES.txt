@@ -2,4 +2,7 @@ trojan://telegram-id-directvpn@3.239.128.106:22222?sni=trj.rollingnext.co.uk&pee
 trojan://2a9ba60d-10ce-4f79-97e7-817334456195@3.85.62.200:54527?sni=tr7.tgcunzhang.xyz&peer=tr7.tgcunzhang.xyz&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - AMAZON-AES ┇ 3.85.62.200
 trojan://telegram-id-directvpn@44.211.71.82:22222?sni=trj.rollingnext.co.uk&peer=trj.rollingnext.co.uk&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - AMAZON-AES ┇ 44.211.71.82
 trojan://telegram-id-directvpn@44.201.217.130:22222?sni=trj.rollingnext.co.uk&peer=trj.rollingnext.co.uk&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - AMAZON-AES ┇ 44.201.217.130
+vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?type=ws&security=tls&path=/Cpanel/Api/Logs/key=rltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&sni=aws98-e05a.ir-learn.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - AMAZON-AES ┇ 23.21.78.224
+vless://04fa7947-c1e9-4739-898b-1c5236851277@18.211.165.196:52784?type=tcp&security=reality&sni=wwwqa.microsoft.com&fp=chrome&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&sid=972f#US 🇺🇸 ┇ VLESS-TCP-RLT - AMAZON-AES ┇ 18.211.165.196
 vless://04fa7947-c1e9-4739-898b-1c5236851277@34.192.88.28:52784?type=tcp&security=reality&sni=wwwqa.microsoft.com&fp=chrome&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&sid=972f#US 🇺🇸 ┇ VLESS-TCP-RLT - AMAZON-AES ┇ 34.192.88.28
+vless://04fa7947-c1e9-4739-898b-1c5236851277@44.221.106.173:52784?type=tcp&security=reality&sni=wwwqa.microsoft.com&fp=chrome&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&sid=972f#US 🇺🇸 ┇ VLESS-TCP-RLT - AMAZON-AES ┇ 44.221.106.173
