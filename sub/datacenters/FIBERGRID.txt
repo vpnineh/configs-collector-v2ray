@@ -1,8 +1,6 @@
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.198
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.239
-vless://267ace9f-1195-4d04-b8b1-3e6912d273ad@196.240.4.36:443?type=xhttp&security=tls&path=/&sni=267ace9f.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.4.36
-vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.5.38
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.198
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#KZ 🇰🇿 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.198.111.207
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?type=xhttp&security=tls&path=/&sni=bc28780a.ferrin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.4.34
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?type=xhttp&security=tls&path=/&sni=bc28780a.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.7
+vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?type=xhttp&security=tls&path=/es/?@MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2048&sni=7d1a74fd.ferrin.uk&fp=chrome#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.6.131
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?type=tcp&security=none#ZA 🇿🇦 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.240.7.8
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.9:443?type=xhttp&security=tls&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&sni=bc28780a.ferrin.uk#ZA 🇿🇦 ┇ VLESS-XHTTP-TLS - FIBERGRID ┇ 196.240.7.9

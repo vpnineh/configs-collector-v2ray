@@ -2,3 +2,5 @@ trojan://Masir_Sefid@37.156.46.29:2053?sni=store.steampowered.com&peer=store.ste
 trojan://Masir_Sefid@83.228.225.220:1040?sni=store.steampowered.com&peer=store.steampowered.com&security=reality#CH 🇨🇭 ┇ TROJAN-TCP-REALITY - Infomaniak Network SA ┇ 83.228.225.220
 trojan://Masir_Sefid@84.234.31.249:443?sni=store.steampowered.com&peer=store.steampowered.com&security=reality#CH 🇨🇭 ┇ TROJAN-TCP-REALITY - Infomaniak Network SA ┇ 84.234.31.249
 vless://d39664df-5bc0-4f49-9894-8f03b4150082@germany-vip.soft26.ir:8443?type=xhttp&security=reality&path=/&sni=www.yahoo.com&fp=chrome&pbk=QLamtir13xwzyWVlPRN3C7lw_fhSBU7X4H3A8zAl5Fg&sid=6f3192#CH 🇨🇭 ┇ VLESS-XHTTP-RLT - Infomaniak Network SA ┇ 84.234.29.132
+vless://Masir_Sefid@83.228.227.31:443?type=tcp&security=reality#CH 🇨🇭 ┇ VLESS-TCP-RLT - Infomaniak Network SA ┇ 83.228.227.31
+vless://f47b9c3c-7b4a-42da-8696-33d426b68562@83.228.244.116:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw&sid=e94651569c57#CH 🇨🇭 ┇ VLESS-TCP-RLT - Infomaniak Network SA ┇ 83.228.244.116

@@ -1,6 +1,5 @@
 trojan://mitivpn@208.103.161.10:443?sni=Api.api-cdn.lifestyle&peer=Api.api-cdn.lifestyle&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - NOTION ┇ 208.103.161.10
 trojan://mitivpn@208.103.161.11:443?sni=Api.api-cdn.lifestyle&peer=Api.api-cdn.lifestyle&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - NOTION ┇ 208.103.161.11
 trojan://mitivpn@208.103.161.8:443?sni=Api.api-cdn.lifestyle&peer=Api.api-cdn.lifestyle&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - NOTION ┇ 208.103.161.8
+vless://83afd88f-200f-4d89-bfc7-66eff160c1d8@208.103.161.32:443?type=ws&security=tls&path=/sg-melbi&sni=josni.hoyes.cloudns.ch#US 🇺🇸 ┇ VLESS-WS-TLS - NOTION ┇ 208.103.161.32
 vless://d042a74a-c305-4eec-a89f-39a348022c92@208.103.161.5:443?type=ws&security=tls&path=/&sni=dry-butterfly-8eb9.tmpgnacio83.workers.dev&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - NOTION ┇ 208.103.161.5
-vless://4edaca83-fb12-4428-9f24-f04a46e2b248@208.103.161.214:443?type=xhttp&security=tls&path=/TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN&sni=cdn.api-cdn.lifestyle&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - NOTION ┇ 208.103.161.214
-vless://4edaca83-fb12-4428-9f24-f04a46e2b248@vip.azki.lifestyle:443?type=xhttp&security=tls&path=/assets/v3/mitivpn&sni=static.zeduium.com&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - NOTION ┇ 208.103.161.215

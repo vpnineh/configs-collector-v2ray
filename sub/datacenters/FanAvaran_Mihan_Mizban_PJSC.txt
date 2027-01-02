@@ -1,2 +1,4 @@
 vless://@narcod_ping@85.133.228.198:41546?type=tcp&security=none&path=/#DE 🇩🇪 ┇ VLESS-TCP-NTLS - FanAvaran Mihan Mizban PJSC ┇ 85.133.228.198
-vless://4718900d-3557-4ab6-95c7-fa0f81399faa@62.60.193.111:27132?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=sw_54X7UK_nI0Orb3zjAAGreR_URC21YMqqQo90GvnE&sid=d4b9#IR 🇮🇷 ┇ VLESS-TCP-RLT - FanAvaran Mihan Mizban PJSC ┇ 62.60.193.111
+vless://d9738de2-1b25-407f-9096-fcb6ddc0aa86@85.133.204.132:80?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - FanAvaran Mihan Mizban PJSC ┇ 85.133.204.132
+vless://7e1f00c2-e0c9-43b3-9e98-6435c9e51f7d@germind.welzivo.ir:5000?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=FhMWFvLreYsLAVipnrvcbHBoYpNC0E9-Jt-ThM6f0Hk&sid=ddfc44847a83078c#IR 🇮🇷 ┇ VLESS-TCP-RLT - FanAvaran Mihan Mizban PJSC ┇ 89.47.198.190
+vless://faf2f198-c197-4832-8a5d-562bcceec69a@de-6-tun.hachamanash.com:5000?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=FhMWFvLreYsLAVipnrvcbHBoYpNC0E9-Jt-ThM6f0Hk&sid=ddfc44847a83078c#IR 🇮🇷 ┇ VLESS-TCP-RLT - FanAvaran Mihan Mizban PJSC ┇ 89.47.198.213

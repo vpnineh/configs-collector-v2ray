@@ -1,1 +1,2 @@
-vless://82f959c3-f99f-4357-ab2b-f779e14e6676@23.27.245.207:443?type=tcp&security=tls&path=/&sni=23.27.245.207.sslip.io&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - Evoxt Enterprise ┇ 23.27.245.207
+vless://82f959c3-f99f-4357-ab2b-f779e14e6676@23.27.245.207:443?type=tcp&security=tls&sni=23.27.245.207.sslip.io&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - Evoxt Enterprise ┇ 23.27.245.207
+vless://b3d8e470-2f6a-41c9-8e57-9a0c5f1b7e28@216.173.64.108:443?type=tcp&security=reality&sni=www.microsoft.com&fp=firefox&flow=xtls-rprx-vision&pbk=hbq5ZAZ99LOLv5y2v6rXtH_KFRfyR9I4YKeIAnzk4FA&sid=2fe7c25b78866e5b#US 🇺🇸 ┇ VLESS-TCP-RLT - Evoxt Enterprise ┇ 216.173.64.108
